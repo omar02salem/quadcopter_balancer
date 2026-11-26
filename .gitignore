@@ -1,0 +1,20 @@
+﻿# IDE & Editor folders
+.vscode/
+.vs/
+*.code-workspace
+
+# Build artifacts & binaries
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.exe
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+data_sheets/

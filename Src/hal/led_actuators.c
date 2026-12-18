@@ -36,6 +36,9 @@ void actuator_out_init(void)
 
 void actuator_out_set_motors(const float thrust[ACTUATOR_MOTOR_COUNT])
 {
+    /* LED-ONLY ACTUATOR BACKEND: no ESC/PWM output is active yet.
+     * The thrust array is visualized by thresholding compass LEDs.
+     */
     if (thrust == 0) {
         return;
     }

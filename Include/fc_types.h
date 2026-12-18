@@ -20,6 +20,9 @@ typedef struct {
     float gyro_x_rad_s;
     float gyro_y_rad_s;
     float gyro_z_rad_s;
+    float mag_x_gauss;
+    float mag_y_gauss;
+    float mag_z_gauss;
 } fc_imu_sample_t;
 
 /* Estimated attitude angles in radians */
